@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import './Header.css';
 import { MainNav } from './MainNav';
 import { SearchBar } from './SearchBar';
 import { UserMenu } from './UserMenu';
