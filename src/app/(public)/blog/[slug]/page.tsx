@@ -1,16 +1,14 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
 
 interface Props {
-  params: {
+  params: Promise<{
     slug: string;
-  };
+  }>;
 }
 
-export default function BlogPost({ params }: Props) {
-  const { slug } = params;
+export default async function BlogPost({ params }: Props) {
+  const { slug } = await params;
 
   // Mock blog data - in production, fetch from API or database
   const blogs: { [key: string]: any } = {
@@ -178,7 +176,7 @@ export default function BlogPost({ params }: Props) {
           <section className="mb-12">
             <h2 className="text-2xl font-bold mb-6">Related Articles</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {post.relatedPosts.map((relatedSlug) => {
+              {post.relatedPosts.map((relatedSlug: string) => {
                 const relatedPost = blogs[relatedSlug] || { title: relatedSlug };
                 return (
                   <Link key={relatedSlug} href={`/blog/${relatedSlug}`}>

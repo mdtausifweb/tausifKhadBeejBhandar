@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import '../../admin.css';
+import '../../../admin.css';
 
 export default function NewBlogPost() {
   const [formData, setFormData] = useState({

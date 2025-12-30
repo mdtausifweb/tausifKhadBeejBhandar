@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import '../admin.css';
+import '../../admin.css';
 
 export const ProductForm: React.FC<{ isEdit?: boolean }> = ({ isEdit = false }) => {
   const [formData, setFormData] = useState({

@@ -1,20 +1,24 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 
 interface Props {
-  params: {
+  params: Promise<{
     categoryId: string;
-  };
+  }>;
 }
 
 export default function Category({ params }: Props) {
-  const { categoryId } = params;
+  const [categoryId, setCategoryId] = useState<string>('');
   const [filters, setFilters] = useState({
     priceRange: 'all',
     rating: 'all',
   });
+
+  useEffect(() => {
+    params.then(({ categoryId }) => setCategoryId(categoryId));
+  }, [params]);
 
   // Map category ID to category name
   const categoryMap: { [key: string]: string } = {

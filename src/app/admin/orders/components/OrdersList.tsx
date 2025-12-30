@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import '../admin.css';
+import '../../admin.css';
 
 interface Order {
   id: string;

@@ -1,16 +1,20 @@
 'use client';
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 
 interface Props {
-  params: {
+  params: Promise<{
     orderId: string;
-  };
+  }>;
 }
 
 export default function OrderDetails({ params }: Props) {
-  const { orderId } = params;
+  const [orderId, setOrderId] = useState<string>('');
+
+  useEffect(() => {
+    params.then(({ orderId }) => setOrderId(orderId));
+  }, [params]);
 
   const order = {
     id: orderId,

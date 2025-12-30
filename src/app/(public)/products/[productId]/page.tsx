@@ -1,18 +1,22 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 
 interface Props {
-  params: {
+  params: Promise<{
     productId: string;
-  };
+  }>;
 }
 
 export default function ProductDetail({ params }: Props) {
-  const { productId } = params;
+  const [productId, setProductId] = useState<string>('');
   const [quantity, setQuantity] = useState(1);
   const [selectedTab, setSelectedTab] = useState('description');
+
+  useEffect(() => {
+    params.then(({ productId }) => setProductId(productId));
+  }, [params]);
 
   // Mock product data - in real app, fetch from API
   const product = {
@@ -21,7 +25,7 @@ export default function ProductDetail({ params }: Props) {
     price: 1250,
     originalPrice: 1500,
     rating: 4.5,
-    reviews: 24,
+    reviewCount: 24,
     inStock: true,
     category: 'Fertilizers',
     sku: 'ORG-NPK-001',
@@ -101,7 +105,7 @@ export default function ProductDetail({ params }: Props) {
               {'★'.repeat(Math.floor(product.rating))}
               {'☆'.repeat(5 - Math.floor(product.rating))}
             </div>
-            <span className="ml-2 text-sm text-gray-600">({product.reviews} reviews)</span>
+            <span className="ml-2 text-sm text-gray-600">({product.reviewCount} reviews)</span>
           </div>
 
           <div className="mb-6">
