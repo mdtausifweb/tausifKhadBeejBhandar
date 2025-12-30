@@ -1,23 +1,113 @@
-# Getting Started with Create React App
+# KHAD Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**KHAD** is a modern e-commerce platform for agricultural products, offering farmers and gardeners access to quality fertilizers, pesticides, tools, and more with fast delivery across Pakistan.
+
+## Project Overview
+
+- **Framework:** Next.js 15 with TypeScript
+- **Styling:** CSS Modules + Custom CSS
+- **State Management:** React Context (ready to integrate)
+- **API Routes:** Node.js backend integration ready
+- **Target Users:** Farmers, gardeners, agricultural professionals
+
+## Features
+
+### Core Structure
+- ✅ **Header Component** - Navigation, search, language selector, user menu, cart icon
+- ✅ **Footer Component** - Company info, quick links, social links, newsletter signup
+- ✅ **Home Page** - Hero section, featured products, category showcase
+- ✅ **Product Listing** - Product grid with filters, ratings, stock status
+- ✅ **Admin Dashboard** - Analytics, product management, order management
+- ✅ **User Dashboard** - Order history, profile management, recommendations
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── layout.tsx              # Root layout with Header & Footer
+│   ├── (public)/               # Public routes
+│   │   ├── page.tsx            # Home page
+│   │   ├── products/           # Product listing
+│   │   ├── [productId]/        # Product detail
+│   │   ├── cart/               # Shopping cart
+│   │   ├── checkout/           # Checkout page
+│   │   ├── blog/               # Blog posts
+│   │   └── categories/         # Category pages
+│   ├── admin/                  # Admin section
+│   │   ├── dashboard/          # Dashboard overview
+│   │   ├── products/           # Product management
+│   │   ├── orders/             # Order management
+│   │   ├── users/              # User management
+│   │   ├── analytics/          # Analytics page
+│   │   └── content/            # Blog/FAQ management
+│   ├── user/                   # User section
+│   │   ├── dashboard/          # User dashboard
+│   │   ├── profile/            # Profile settings
+│   │   ├── orders/             # Order history
+│   │   └── recommendations/    # Personalized recommendations
+│   ├── api/                    # API Routes
+│   │   ├── auth/               # Authentication
+│   │   ├── products/           # Product API
+│   │   ├── orders/             # Order API
+│   │   └── users/              # User API
+│   └── components/
+│       └── layout/
+│           ├── Header/         # Header components
+│           ├── Footer/         # Footer components
+│           └── Sidebar/        # Sidebar components
+└── types/                      # TypeScript types
+
+```
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/khad_frontend.git
+
+# Navigate to project directory
+cd khad_frontend
+
+# Install dependencies
+npm install
+
+# Copy environment variables
+cp .env.example .env.local
+```
+
+### Development
+
+```bash
+# Start development server
+npm run dev
+
+# Open in browser
+# http://localhost:3000
+```
+
+### Building
+
+```bash
+# Build for production
+npm run build
+
+# Start production server
+npm start
+```
 
 ## Available Scripts
 
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm test` - Run tests (React Testing Library configured)
 
 ### `npm run build`
 
