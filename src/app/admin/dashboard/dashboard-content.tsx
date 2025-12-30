@@ -1,6 +1,7 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
+import Link from 'next/link';
 import { StatisticsCard } from './components/StatisticsCard';
 import { RecentOrdersTable } from './components/RecentOrdersTable';
 import { TopProducts } from './components/TopProducts';
@@ -8,41 +9,37 @@ import { SalesChart } from './components/SalesChart';
 import './dashboard.css';
 
 export default function AdminDashboard() {
+  const [timeRange, setTimeRange] = useState('month');
+
   // Mock statistics data
-  const statistics: Array<{
-    title: string;
-    value: string;
-    change: string;
-    icon: string;
-    trend: 'up' | 'down';
-  }> = [
+  const statistics = [
     {
       title: 'Total Revenue',
       value: 'Rs. 1,24,500',
       change: '+12.5%',
       icon: '💰',
-      trend: 'up',
+      trend: 'up' as const,
     },
     {
       title: 'Total Orders',
       value: '456',
       change: '+8.2%',
       icon: '📦',
-      trend: 'up',
+      trend: 'up' as const,
     },
     {
       title: 'Total Customers',
       value: '1,234',
       change: '+5.3%',
       icon: '👥',
-      trend: 'up',
+      trend: 'up' as const,
     },
     {
       title: 'Products Listed',
       value: '89',
       change: '+2.1%',
       icon: '🛍️',
-      trend: 'up',
+      trend: 'up' as const,
     },
   ];
 
