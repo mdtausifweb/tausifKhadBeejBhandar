@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import '../../../admin.css';
 
 export default function NewFAQ() {
   const [formData, setFormData] = useState({

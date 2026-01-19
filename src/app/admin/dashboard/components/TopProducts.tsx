@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import '../dashboard.css';
 
 interface Product {
   name: string;

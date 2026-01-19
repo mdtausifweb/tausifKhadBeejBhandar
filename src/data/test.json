@@ -1,0 +1,1603 @@
+
+[
+  {
+    "id": "SCI_10_CHEM_001",
+    "question": {
+      "hi": "रासायनिक अभिक्रिया में द्रव्यमान संरक्षण का नियम किसने प्रस्तावित किया?",
+      "en": "Who proposed the law of conservation of mass in a chemical reaction?"
+    },
+    "options_hi": ["लैवॉइज़ियर", "डाल्टन", "आवोगाद्रो", "प्राउस्ट"],
+    "options_en": ["Lavoisier", "Dalton", "Avogadro", "Proust"],
+    "correct_answer_hi": "लैवॉइज़ियर",
+    "correct_answer_en": "Lavoisier",
+    "topic_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "topic_en": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_002",
+    "question": {
+      "hi": "निम्नलिखित में से कौन सा संयोजन अभिक्रिया का उदाहरण है?",
+      "en": "Which of the following is an example of a combination reaction?"
+    },
+    "options_hi": ["2H₂ + O₂ → 2H₂O", "CaCO₃ → CaO + CO₂", "Zn + H₂SO₄ → ZnSO₄ + H₂", "AgNO₃ + NaCl → AgCl + NaNO₃"],
+    "options_en": ["2H₂ + O₂ → 2H₂O", "CaCO₃ → CaO + CO₂", "Zn + H₂SO₄ → ZnSO₄ + H₂", "AgNO₃ + NaCl → AgCl + NaNO₃"],
+    "correct_answer_hi": "2H₂ + O₂ → 2H₂O",
+    "correct_answer_en": "2H₂ + O₂ → 2H₂O",
+    "topic_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "topic_en": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_003",
+    "question": {
+      "hi": "वह अभिक्रिया जिसमें वैद्युत ऊर्जा का प्रयोग कर रासायनिक परिवर्तन किया जाता है, कहलाती है:",
+      "en": "The reaction in which electrical energy is used to bring about chemical change is called:"
+    },
+    "options_hi": ["उदासीनीकरण", "अवक्षेपण", "विघटन", "विधुत् अपघटन"],
+    "options_en": ["Neutralization", "Precipitation", "Decomposition", "Electrolysis"],
+    "correct_answer_hi": "विधुत् अपघटन",
+    "correct_answer_en": "Electrolysis",
+    "topic_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "topic_en": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_004",
+    "question": {
+      "hi": "फेरस सल्फेट का सूत्र क्या है?",
+      "en": "What is the formula of ferrous sulfate?"
+    },
+    "options_hi": ["FeSO₄", "Fe₂(SO₄)₃", "FeS", "Fe₂O₃"],
+    "options_en": ["FeSO₄", "Fe₂(SO₄)₃", "FeS", "Fe₂O₃"],
+    "correct_answer_hi": "FeSO₄",
+    "correct_answer_en": "FeSO₄",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_005",
+    "question": {
+      "hi": "pH स्केल पर किसी उदासीन विलयन का मान क्या होता है?",
+      "en": "What is the pH value of a neutral solution on the pH scale?"
+    },
+    "options_hi": ["0", "7", "14", "10"],
+    "options_en": ["0", "7", "14", "10"],
+    "correct_answer_hi": "7",
+    "correct_answer_en": "7",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_006",
+    "question": {
+      "hi": "बेकिंग सोडा का रासायनिक नाम क्या है?",
+      "en": "What is the chemical name of baking soda?"
+    },
+    "options_hi": ["सोडियम कार्बोनेट", "सोडियम बाइकार्बोनेट", "कैल्शियम कार्बोनेट", "मैग्नीशियम हाइड्रॉक्साइड"],
+    "options_en": ["Sodium carbonate", "Sodium bicarbonate", "Calcium carbonate", "Magnesium hydroxide"],
+    "correct_answer_hi": "सोडियम बाइकार्बोनेट",
+    "correct_answer_en": "Sodium bicarbonate",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_007",
+    "question": {
+      "hi": "प्लास्टर ऑफ पेरिस में पानी मिलाने पर कौन सा पदार्थ बनता है?",
+      "en": "What substance is formed when water is added to Plaster of Paris?"
+    },
+    "options_hi": ["जिप्सम", "चूना", "सीमेंट", "एल्यूमिना"],
+    "options_en": ["Gypsum", "Lime", "Cement", "Alumina"],
+    "correct_answer_hi": "जिप्सम",
+    "correct_answer_en": "Gypsum",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_008",
+    "question": {
+      "hi": "धातुएं विद्युत की सुचालक होती हैं क्योंकि:",
+      "en": "Metals are good conductors of electricity because:"
+    },
+    "options_hi": ["उनमें मुक्त इलेक्ट्रॉन होते हैं", "उनमें मुक्त प्रोटॉन होते हैं", "वे कठोर होती हैं", "उनका गलनांक उच्च होता है"],
+    "options_en": ["They have free electrons", "They have free protons", "They are hard", "They have high melting points"],
+    "correct_answer_hi": "उनमें मुक्त इलेक्ट्रॉन होते हैं",
+    "correct_answer_en": "They have free electrons",
+    "topic_hi": "धातु एवं अधातु",
+    "topic_en": "Metals and Non-metals",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_009",
+    "question": {
+      "hi": "सोडियम धातु को मिट्टी के तेल में रखा जाता है क्योंकि:",
+      "en": "Sodium metal is stored in kerosene because:"
+    },
+    "options_hi": ["यह वायु में जलने लगती है", "यह जल में घुल जाती है", "यह महंगी है", "यह विषैली है"],
+    "options_en": ["It catches fire in air", "It dissolves in water", "It is expensive", "It is poisonous"],
+    "correct_answer_hi": "यह वायु में जलने लगती है",
+    "correct_answer_en": "It catches fire in air",
+    "topic_hi": "धातु एवं अधातु",
+    "topic_en": "Metals and Non-metals",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_010",
+    "question": {
+      "hi": "आयरन पर जंग लगना किस प्रकार की अभिक्रिया है?",
+      "en": "Rusting of iron is which type of reaction?"
+    },
+    "options_hi": ["संयोजन", "विघटन", "उभय अपघटन", "ऑक्सीकरण"],
+    "options_en": ["Combination", "Decomposition", "Double displacement", "Oxidation"],
+    "correct_answer_hi": "ऑक्सीकरण",
+    "correct_answer_en": "Oxidation",
+    "topic_hi": "धातु एवं अधातु",
+    "topic_en": "Metals and Non-metals",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_011",
+    "question": {
+      "hi": "कार्बन के किस गुण के कारण हीरा सबसे कठोर पदार्थ है?",
+      "en": "Which property of carbon makes diamond the hardest substance?"
+    },
+    "options_hi": ["सहसंयोजक बंध", "आयनिक बंध", "हाइड्रोजन बंध", "वान डर वाल्स बल"],
+    "options_en": ["Covalent bonding", "Ionic bonding", "Hydrogen bonding", "Van der Waals forces"],
+    "correct_answer_hi": "सहसंयोजक बंध",
+    "correct_answer_en": "Covalent bonding",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_012",
+    "question": {
+      "hi": "एथेनॉल का सूत्र क्या है?",
+      "en": "What is the formula of ethanol?"
+    },
+    "options_hi": ["CH₃OH", "C₂H₅OH", "CH₃COOH", "C₆H₁₂O₆"],
+    "options_en": ["CH₃OH", "C₂H₅OH", "CH₃COOH", "C₆H₁₂O₆"],
+    "correct_answer_hi": "C₂H₅OH",
+    "correct_answer_en": "C₂H₅OH",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_013",
+    "question": {
+      "hi": "साबुन और डिटर्जेंट की सफाई क्रिया का सिद्धांत क्या है?",
+      "en": "What is the principle behind the cleansing action of soaps and detergents?"
+    },
+    "options_hi": ["हाइड्रोफोबिक और हाइड्रोफिलिक गुण", "ऑक्सीकरण", "अपचयन", "उत्प्रेरण"],
+    "options_en": ["Hydrophobic and hydrophilic properties", "Oxidation", "Reduction", "Catalysis"],
+    "correct_answer_hi": "हाइड्रोफोबिक और हाइड्रोफिलिक गुण",
+    "correct_answer_en": "Hydrophobic and hydrophilic properties",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_014",
+    "question": {
+      "hi": "अपमार्जक कठोर जल में भी झाग देते हैं क्योंकि:",
+      "en": "Detergents give lather even in hard water because:"
+    },
+    "options_hi": ["वे कैल्शियम और मैग्नीशियम आयनों से अवक्षेपित नहीं होते", "वे सस्ते हैं", "वे अम्लीय होते हैं", "वे उच्च ताप पर कार्य करते हैं"],
+    "options_en": ["They do not precipitate with calcium and magnesium ions", "They are cheap", "They are acidic", "They work at high temperatures"],
+    "correct_answer_hi": "वे कैल्शियम और मैग्नीशियम आयनों से अवक्षेपित नहीं होते",
+    "correct_answer_en": "They do not precipitate with calcium and magnesium ions",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_015",
+    "question": {
+      "hi": "आवर्त सारणी में तत्वों के वर्गीकरण का आधार क्या है?",
+      "en": "What is the basis of classification of elements in the periodic table?"
+    },
+    "options_hi": ["परमाणु संख्या", "परमाणु द्रव्यमान", "इलेक्ट्रॉन विन्यास", "ऑक्सीकरण अवस्था"],
+    "options_en": ["Atomic number", "Atomic mass", "Electronic configuration", "Oxidation state"],
+    "correct_answer_hi": "परमाणु संख्या",
+    "correct_answer_en": "Atomic number",
+    "topic_hi": "तत्वों का आवर्त वर्गीकरण",
+    "topic_en": "Periodic Classification of Elements",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_016",
+    "question": {
+      "hi": "आधुनिक आवर्त सारणी में समूहों की संख्या कितनी है?",
+      "en": "How many groups are there in the modern periodic table?"
+    },
+    "options_hi": ["7", "8", "18", "32"],
+    "options_en": ["7", "8", "18", "32"],
+    "correct_answer_hi": "18",
+    "correct_answer_en": "18",
+    "topic_hi": "तत्वों का आवर्त वर्गीकरण",
+    "topic_en": "Periodic Classification of Elements",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_017",
+    "question": {
+      "hi": "आवर्त सारणी में बायें से दायें जाने पर परमाणु आकार कैसे परिवर्तित होता है?",
+      "en": "How does atomic size change from left to right in the periodic table?"
+    },
+    "options_hi": ["बढ़ता है", "घटता है", "समान रहता है", "अनियमित होता है"],
+    "options_en": ["Increases", "Decreases", "Remains same", "Irregular"],
+    "correct_answer_hi": "घटता है",
+    "correct_answer_en": "Decreases",
+    "topic_hi": "तत्वों का आवर्त वर्गीकरण",
+    "topic_en": "Periodic Classification of Elements",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_018",
+    "question": {
+      "hi": "क्लोरीन की विद्युत्-ऋणात्मकता फ्लोरीन से कम क्यों होती है?",
+      "en": "Why is electronegativity of chlorine less than fluorine?"
+    },
+    "options_hi": ["परमाणु आकार बड़ा होता है", "परमाणु आकार छोटा होता है", "अधिक कोश होते हैं", "कम इलेक्ट्रॉन होते हैं"],
+    "options_en": ["Atomic size is larger", "Atomic size is smaller", "More shells", "Fewer electrons"],
+    "correct_answer_hi": "परमाणु आकार बड़ा होता है",
+    "correct_answer_en": "Atomic size is larger",
+    "topic_hi": "तत्वों का आवर्त वर्गीकरण",
+    "topic_en": "Periodic Classification of Elements",
+    "subject": "chemistry",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_019",
+    "question": {
+      "hi": "किस अम्ल का उपयोग सीसा संचायक सेल में किया जाता है?",
+      "en": "Which acid is used in lead storage battery?"
+    },
+    "options_hi": ["सल्फ्यूरिक अम्ल", "नाइट्रिक अम्ल", "हाइड्रोक्लोरिक अम्ल", "एसिटिक अम्ल"],
+    "options_en": ["Sulfuric acid", "Nitric acid", "Hydrochloric acid", "Acetic acid"],
+    "correct_answer_hi": "सल्फ्यूरिक अम्ल",
+    "correct_answer_en": "Sulfuric acid",
+    "topic_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "topic_en": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_020",
+    "question": {
+      "hi": "द्रवित पेट्रोलियम गैस (LPG) का मुख्य घटक क्या है?",
+      "en": "What is the main component of Liquefied Petroleum Gas (LPG)?"
+    },
+    "options_hi": ["ब्यूटेन", "प्रोपेन", "मीथेन", "इथेन"],
+    "options_en": ["Butane", "Propane", "Methane", "Ethane"],
+    "correct_answer_hi": "ब्यूटेन",
+    "correct_answer_en": "Butane",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_021",
+    "question": {
+      "hi": "प्रकाश का वेग निर्वात में कितना होता है?",
+      "en": "What is the speed of light in vacuum?"
+    },
+    "options_hi": ["3 × 10⁸ m/s", "3 × 10⁵ km/s", "3 × 10⁶ m/s", "3 × 10¹⁰ cm/s"],
+    "options_en": ["3 × 10⁸ m/s", "3 × 10⁵ km/s", "3 × 10⁶ m/s", "3 × 10¹⁰ cm/s"],
+    "correct_answer_hi": "3 × 10⁸ m/s",
+    "correct_answer_en": "3 × 10⁸ m/s",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_022",
+    "question": {
+      "hi": "अवतल दर्पण की फोकस दूरी और वक्रता त्रिज्या में क्या संबंध है?",
+      "en": "What is the relationship between focal length and radius of curvature for a concave mirror?"
+    },
+    "options_hi": ["f = R", "f = R/2", "f = 2R", "f = R²"],
+    "options_en": ["f = R", "f = R/2", "f = 2R", "f = R²"],
+    "correct_answer_hi": "f = R/2",
+    "correct_answer_en": "f = R/2",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_023",
+    "question": {
+      "hi": "किस दर्पण में वस्तु का सीधा और आवर्धित प्रतिबिंब बनता है?",
+      "en": "Which mirror forms an erect and magnified image of an object?"
+    },
+    "options_hi": ["समतल दर्पण", "उत्तल दर्पण", "अवतल दर्पण जब वस्तु फोकस और ध्रुव के बीच हो", "अवतल दर्पण जब वस्तु वक्रता केंद्र पर हो"],
+    "options_en": ["Plane mirror", "Convex mirror", "Concave mirror when object between focus and pole", "Concave mirror when object at center of curvature"],
+    "correct_answer_hi": "अवतल दर्पण जब वस्तु फोकस और ध्रुव के बीच हो",
+    "correct_answer_en": "Concave mirror when object between focus and pole",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_024",
+    "question": {
+      "hi": "प्रकाश के अपवर्तन का नियम किसने दिया?",
+      "en": "Who gave the laws of refraction of light?"
+    },
+    "options_hi": ["न्यूटन", "स्नेल", "हाइगेन", "आइंस्टीन"],
+    "options_en": ["Newton", "Snell", "Huygens", "Einstein"],
+    "correct_answer_hi": "स्नेल",
+    "correct_answer_en": "Snell",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_025",
+    "question": {
+      "hi": "लेंस की क्षमता का SI मात्रक क्या है?",
+      "en": "What is the SI unit of power of a lens?"
+    },
+    "options_hi": ["डायोप्टर", "वाट", "जूल", "न्यूटन"],
+    "options_en": ["Diopter", "Watt", "Joule", "Newton"],
+    "correct_answer_hi": "डायोप्टर",
+    "correct_answer_en": "Diopter",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_026",
+    "question": {
+      "hi": "मानव नेत्र में रेटिना पर प्रतिबिंब कैसा बनता है?",
+      "en": "What type of image is formed on the retina in human eye?"
+    },
+    "options_hi": ["वास्तविक और उल्टा", "आभासी और सीधा", "वास्तविक और सीधा", "आभासी और उल्टा"],
+    "options_en": ["Real and inverted", "Virtual and erect", "Real and erect", "Virtual and inverted"],
+    "correct_answer_hi": "वास्तविक और उल्टा",
+    "correct_answer_en": "Real and inverted",
+    "topic_hi": "मानव नेत्र तथा रंगबिरंगा संसार",
+    "topic_en": "Human Eye and Colourful World",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_027",
+    "question": {
+      "hi": "निकट दृष्टि दोष को किस प्रकार के लेंस से ठीक किया जाता है?",
+      "en": "Myopia is corrected by which type of lens?"
+    },
+    "options_hi": ["उत्तल लेंस", "अवतल लेंस", "बाइफोकल लेंस", "सिलिंड्रिकल लेंस"],
+    "options_en": ["Convex lens", "Concave lens", "Bifocal lens", "Cylindrical lens"],
+    "correct_answer_hi": "अवतल लेंस",
+    "correct_answer_en": "Concave lens",
+    "topic_hi": "मानव नेत्र तथा रंगबिरंगा संसार",
+    "topic_en": "Human Eye and Colourful World",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_028",
+    "question": {
+      "hi": "इन्द्रधनुष बनने का कारण है:",
+      "en": "The reason for formation of rainbow is:"
+    },
+    "options_hi": ["प्रकाश का परिक्षेपण", "प्रकाश का विवर्तन", "प्रकाश का व्यतिकरण", "प्रकाश का ध्रुवण"],
+    "options_en": ["Dispersion of light", "Diffraction of light", "Interference of light", "Polarization of light"],
+    "correct_answer_hi": "प्रकाश का परिक्षेपण",
+    "correct_answer_en": "Dispersion of light",
+    "topic_hi": "मानव नेत्र तथा रंगबिरंगा संसार",
+    "topic_en": "Human Eye and Colourful World",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_029",
+    "question": {
+      "hi": "विद्युत धारा का SI मात्रक क्या है?",
+      "en": "What is the SI unit of electric current?"
+    },
+    "options_hi": ["वोल्ट", "ऐम्पियर", "ओम", "वाट"],
+    "options_en": ["Volt", "Ampere", "Ohm", "Watt"],
+    "correct_answer_hi": "ऐम्पियर",
+    "correct_answer_en": "Ampere",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_030",
+    "question": {
+      "hi": "ओम का नियम किसने दिया?",
+      "en": "Who gave Ohm's law?"
+    },
+    "options_hi": ["जॉर्ज ओम", "एंड्रे मैरी ऐम्पियर", "अलेस्सांद्रो वोल्टा", "जेम्स वाट"],
+    "options_en": ["Georg Ohm", "André-Marie Ampère", "Alessandro Volta", "James Watt"],
+    "correct_answer_hi": "जॉर्ज ओम",
+    "correct_answer_en": "Georg Ohm",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_031",
+    "question": {
+      "hi": "किसी चालक का प्रतिरोध किन कारकों पर निर्भर करता है?",
+      "en": "The resistance of a conductor depends on which factors?"
+    },
+    "options_hi": ["केवल लंबाई", "केवल अनुप्रस्थ काट क्षेत्रफल", "लंबाई और अनुप्रस्थ काट क्षेत्रफल", "तापमान और पदार्थ"],
+    "options_en": ["Only length", "Only cross-sectional area", "Length and cross-sectional area", "Temperature and material"],
+    "correct_answer_hi": "लंबाई और अनुप्रस्थ काट क्षेत्रफल",
+    "correct_answer_en": "Length and cross-sectional area",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_032",
+    "question": {
+      "hi": "श्रेणीक्रम में जुड़े प्रतिरोधों का तुल्य प्रतिरोध कैसा होता है?",
+      "en": "What is the equivalent resistance of resistors connected in series?"
+    },
+    "options_hi": ["सभी प्रतिरोधों का योग", "सभी प्रतिरोधों के व्युत्क्रमों का योग", "सबसे छोटा प्रतिरोध", "सबसे बड़ा प्रतिरोध"],
+    "options_en": ["Sum of all resistances", "Sum of reciprocals of all resistances", "Smallest resistance", "Largest resistance"],
+    "correct_answer_hi": "सभी प्रतिरोधों का योग",
+    "correct_answer_en": "Sum of all resistances",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_033",
+    "question": {
+      "hi": "विद्युत शक्ति का सूत्र क्या है?",
+      "en": "What is the formula for electric power?"
+    },
+    "options_hi": ["P = VI", "P = I²R", "P = V²/R", "उपरोक्त सभी"],
+    "options_en": ["P = VI", "P = I²R", "P = V²/R", "All of the above"],
+    "correct_answer_hi": "उपरोक्त सभी",
+    "correct_answer_en": "All of the above",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_034",
+    "question": {
+      "hi": "विद्युत मोटर किस सिद्धांत पर कार्य करती है?",
+      "en": "Electric motor works on which principle?"
+    },
+    "options_hi": ["विद्युत चुम्बकीय प्रेरण", "चुम्बकीय क्षेत्र में धारावाही चालक पर बल", "तापीय प्रभाव", "रासायनिक प्रभाव"],
+    "options_en": ["Electromagnetic induction", "Force on current carrying conductor in magnetic field", "Heating effect", "Chemical effect"],
+    "correct_answer_hi": "चुम्बकीय क्षेत्र में धारावाही चालक पर बल",
+    "correct_answer_en": "Force on current carrying conductor in magnetic field",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_035",
+    "question": {
+      "hi": "विद्युत जनरेटर किस सिद्धांत पर कार्य करता है?",
+      "en": "Electric generator works on which principle?"
+    },
+    "options_hi": ["विद्युत चुम्बकीय प्रेरण", "चुम्बकीय क्षेत्र में धारावाही चालक पर बल", "तापीय प्रभाव", "रासायनिक प्रभाव"],
+    "options_en": ["Electromagnetic induction", "Force on current carrying conductor in magnetic field", "Heating effect", "Chemical effect"],
+    "correct_answer_hi": "विद्युत चुम्बकीय प्रेरण",
+    "correct_answer_en": "Electromagnetic induction",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_036",
+    "question": {
+      "hi": "किसी चुम्बक के चारों ओर का वह क्षेत्र जहाँ उसका चुम्बकीय प्रभाव अनुभव किया जा सके, कहलाता है:",
+      "en": "The region around a magnet where its magnetic influence can be experienced is called:"
+    },
+    "options_hi": ["चुम्बकीय क्षेत्र", "विद्युत क्षेत्र", "गुरुत्वाकर्षण क्षेत्र", "चुम्बकीय ध्रुव"],
+    "options_en": ["Magnetic field", "Electric field", "Gravitational field", "Magnetic pole"],
+    "correct_answer_hi": "चुम्बकीय क्षेत्र",
+    "correct_answer_en": "Magnetic field",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_037",
+    "question": {
+      "hi": "विद्युत परिपथ में फ्यूज का क्या कार्य है?",
+      "en": "What is the function of a fuse in an electric circuit?"
+    },
+    "options_hi": ["विद्युत धारा को नियंत्रित करना", "परिपथ को ओवरलोड से बचाना", "वोल्टेज को नियंत्रित करना", "ऊर्जा को संग्रहित करना"],
+    "options_en": ["Control electric current", "Protect circuit from overload", "Control voltage", "Store energy"],
+    "correct_answer_hi": "परिपथ को ओवरलोड से बचाना",
+    "correct_answer_en": "Protect circuit from overload",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_038",
+    "question": {
+      "hi": "ऊर्जा का SI मात्रक क्या है?",
+      "en": "What is the SI unit of energy?"
+    },
+    "options_hi": ["जूल", "वाट", "न्यूटन", "पास्कल"],
+    "options_en": ["Joule", "Watt", "Newton", "Pascal"],
+    "correct_answer_hi": "जूल",
+    "correct_answer_en": "Joule",
+    "topic_hi": "ऊर्जा के स्रोत",
+    "topic_en": "Sources of Energy",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_039",
+    "question": {
+      "hi": "सौर सेल किस प्रकार की ऊर्जा को विद्युत ऊर्जा में बदलता है?",
+      "en": "Solar cell converts which type of energy into electrical energy?"
+    },
+    "options_hi": ["प्रकाश ऊर्जा", "तापीय ऊर्जा", "रासायनिक ऊर्जा", "यांत्रिक ऊर्जा"],
+    "options_en": ["Light energy", "Thermal energy", "Chemical energy", "Mechanical energy"],
+    "correct_answer_hi": "प्रकाश ऊर्जा",
+    "correct_answer_en": "Light energy",
+    "topic_hi": "ऊर्जा के स्रोत",
+    "topic_en": "Sources of Energy",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_040",
+    "question": {
+      "hi": "पवन ऊर्जा का प्राथमिक स्रोत क्या है?",
+      "en": "What is the primary source of wind energy?"
+    },
+    "options_hi": ["सूर्य", "पृथ्वी का घूर्णन", "चंद्रमा", "ज्वालामुखी"],
+    "options_en": ["Sun", "Earth's rotation", "Moon", "Volcanoes"],
+    "correct_answer_hi": "सूर्य",
+    "correct_answer_en": "Sun",
+    "topic_hi": "ऊर्जा के स्रोत",
+    "topic_en": "Sources of Energy",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_041",
+    "question": {
+      "hi": "प्रकाश संश्लेषण में कौन सी गैस मुक्त होती है?",
+      "en": "Which gas is released during photosynthesis?"
+    },
+    "options_hi": ["कार्बन डाइऑक्साइड", "ऑक्सीजन", "नाइट्रोजन", "हाइड्रोजन"],
+    "options_en": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+    "correct_answer_hi": "ऑक्सीजन",
+    "correct_answer_en": "Oxygen",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_042",
+    "question": {
+      "hi": "मानव शरीर में भोजन का पाचन कहाँ शुरू होता है?",
+      "en": "Where does digestion of food begin in human body?"
+    },
+    "options_hi": ["मुँह", "आमाशय", "छोटी आँत", "बड़ी आँत"],
+    "options_en": ["Mouth", "Stomach", "Small intestine", "Large intestine"],
+    "correct_answer_hi": "मुँह",
+    "correct_answer_en": "Mouth",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_043",
+    "question": {
+      "hi": "मानव हृदय में कितने कोष्ठ होते हैं?",
+      "en": "How many chambers are there in human heart?"
+    },
+    "options_hi": ["2", "3", "4", "5"],
+    "options_en": ["2", "3", "4", "5"],
+    "correct_answer_hi": "4",
+    "correct_answer_en": "4",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_044",
+    "question": {
+      "hi": "मानव श्वसन तंत्र का मुख्य अंग कौन सा है?",
+      "en": "Which is the main organ of human respiratory system?"
+    },
+    "options_hi": ["फेफड़े", "हृदय", "यकृत", "वृक्क"],
+    "options_en": ["Lungs", "Heart", "Liver", "Kidneys"],
+    "correct_answer_hi": "फेफड़े",
+    "correct_answer_en": "Lungs",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_045",
+    "question": {
+      "hi": "मूत्र का निर्माण किस अंग में होता है?",
+      "en": "In which organ is urine formed?"
+    },
+    "options_hi": ["यकृत", "वृक्क", "आमाशय", "अग्न्याशय"],
+    "options_en": ["Liver", "Kidneys", "Stomach", "Pancreas"],
+    "correct_answer_hi": "वृक्क",
+    "correct_answer_en": "Kidneys",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_046",
+    "question": {
+      "hi": "पौधों में जल और खनिज लवणों का परिवहन किसके द्वारा होता है?",
+      "en": "Transport of water and minerals in plants occurs through:"
+    },
+    "options_hi": ["फ्लोएम", "जाइलम", "कैम्बियम", "रंध्र"],
+    "options_en": ["Phloem", "Xylem", "Cambium", "Stomata"],
+    "correct_answer_hi": "जाइलम",
+    "correct_answer_en": "Xylem",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_047",
+    "question": {
+      "hi": "पौधों में प्रकाश संश्लेषण किस कोशिकांग में होता है?",
+      "en": "In which cell organelle does photosynthesis occur in plants?"
+    },
+    "options_hi": ["माइटोकॉन्ड्रिया", "क्लोरोप्लास्ट", "राइबोसोम", "गॉल्जी उपकरण"],
+    "options_en": ["Mitochondria", "Chloroplast", "Ribosome", "Golgi apparatus"],
+    "correct_answer_hi": "क्लोरोप्लास्ट",
+    "correct_answer_en": "Chloroplast",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_048",
+    "question": {
+      "hi": "मनुष्य में लैंगिक जनन में नर युग्मक क्या कहलाता है?",
+      "en": "What is the male gamete called in human sexual reproduction?"
+    },
+    "options_hi": ["अंडाणु", "शुक्राणु", "युग्मनज", "भ्रूण"],
+    "options_en": ["Ovum", "Sperm", "Zygote", "Embryo"],
+    "correct_answer_hi": "शुक्राणु",
+    "correct_answer_en": "Sperm",
+    "topic_hi": "जनन",
+    "topic_en": "Reproduction",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_049",
+    "question": {
+      "hi": "मानव में गर्भावस्था की अवधि कितनी होती है?",
+      "en": "What is the duration of pregnancy in humans?"
+    },
+    "options_hi": ["6 महीने", "9 महीने", "12 महीने", "3 महीने"],
+    "options_en": ["6 months", "9 months", "12 months", "3 months"],
+    "correct_answer_hi": "9 महीने",
+    "correct_answer_en": "9 months",
+    "topic_hi": "जनन",
+    "topic_en": "Reproduction",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_050",
+    "question": {
+      "hi": "किसी जीव की विशिष्ट आकृति और कार्य को नियंत्रित करने वाली आनुवंशिक इकाई क्या कहलाती है?",
+      "en": "What is the genetic unit that controls specific shape and function of an organism called?"
+    },
+    "options_hi": ["क्रोमोसोम", "जीन", "DNA", "RNA"],
+    "options_en": ["Chromosome", "Gene", "DNA", "RNA"],
+    "correct_answer_hi": "जीन",
+    "correct_answer_en": "Gene",
+    "topic_hi": "आनुवंशिकता एवं जैव विकास",
+    "topic_en": "Heredity and Evolution",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_051",
+    "question": {
+      "hi": "मनुष्य में लिंग निर्धारण किसके द्वारा होता है?",
+      "en": "Sex determination in humans is done by:"
+    },
+    "options_hi": ["X और Y गुणसूत्र", "केवल X गुणसूत्र", "केवल Y गुणसूत्र", "सभी गुणसूत्र"],
+    "options_en": ["X and Y chromosomes", "Only X chromosome", "Only Y chromosome", "All chromosomes"],
+    "correct_answer_hi": "X और Y गुणसूत्र",
+    "correct_answer_en": "X and Y chromosomes",
+    "topic_hi": "आनुवंशिकता एवं जैव विकास",
+    "topic_en": "Heredity and Evolution",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_052",
+    "question": {
+      "hi": "डार्विन के विकासवाद के सिद्धांत में 'प्राकृतिक चयन' क्या है?",
+      "en": "What is 'Natural Selection' in Darwin's theory of evolution?"
+    },
+    "options_hi": ["व्यक्तियों का अस्तित्व के लिए संघर्ष", "पर्यावरण के अनुकूल व्यक्तियों का जीवित रहना", "जीवों का स्वयं को बदलना", "उपार्जित लक्षणों की वंशागति"],
+    "options_en": ["Struggle for existence of individuals", "Survival of individuals adapted to environment", "Organisms changing themselves", "Inheritance of acquired characteristics"],
+    "correct_answer_hi": "पर्यावरण के अनुकूल व्यक्तियों का जीवित रहना",
+    "correct_answer_en": "Survival of individuals adapted to environment",
+    "topic_hi": "आनुवंशिकता एवं जैव विकास",
+    "topic_en": "Heredity and Evolution",
+    "subject": "biology",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_053",
+    "question": {
+      "hi": "मनुष्य का वैज्ञानिक नाम क्या है?",
+      "en": "What is the scientific name of human?"
+    },
+    "options_hi": ["होमो सेपियन्स", "पैन ट्रोग्लोडाइट्स", "ऑस्ट्रेलोपिथेकस", "नींडरथल"],
+    "options_en": ["Homo sapiens", "Pan troglodytes", "Australopithecus", "Neanderthal"],
+    "correct_answer_hi": "होमो सेपियन्स",
+    "correct_answer_en": "Homo sapiens",
+    "topic_hi": "आनुवंशिकता एवं जैव विकास",
+    "topic_en": "Heredity and Evolution",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_054",
+    "question": {
+      "hi": "वे जीव जो स्वयं का भोजन स्वयं बनाते हैं, कहलाते हैं:",
+      "en": "Organisms that make their own food are called:"
+    },
+    "options_hi": ["मृतोपजीवी", "परजीवी", "स्वपोषी", "विषमपोषी"],
+    "options_en": ["Saprophytes", "Parasites", "Autotrophs", "Heterotrophs"],
+    "correct_answer_hi": "स्वपोषी",
+    "correct_answer_en": "Autotrophs",
+    "topic_hi": "पर्यावरण",
+    "topic_en": "Environment",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_055",
+    "question": {
+      "hi": "पारिस्थितिकी तंत्र में ऊर्जा का प्रवाह किस दिशा में होता है?",
+      "en": "In which direction does energy flow in an ecosystem?"
+    },
+    "options_hi": ["एकदिशीय", "चक्रीय", "द्विदिशीय", "बहुदिशीय"],
+    "options_en": ["Unidirectional", "Cyclic", "Bidirectional", "Multidirectional"],
+    "correct_answer_hi": "एकदिशीय",
+    "correct_answer_en": "Unidirectional",
+    "topic_hi": "पर्यावरण",
+    "topic_en": "Environment",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_056",
+    "question": {
+      "hi": "किस पदार्थ के अणु में ऑक्सीजन और हाइड्रोजन 1:2 के अनुपात में होते हैं?",
+      "en": "Which substance has oxygen and hydrogen in 1:2 ratio in its molecule?"
+    },
+    "options_hi": ["कार्बन डाइऑक्साइड", "जल", "अमोनिया", "मीथेन"],
+    "options_en": ["Carbon dioxide", "Water", "Ammonia", "Methane"],
+    "correct_answer_hi": "जल",
+    "correct_answer_en": "Water",
+    "topic_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "topic_en": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_057",
+    "question": {
+      "hi": "श्वसन किस प्रकार की रासायनिक अभिक्रिया है?",
+      "en": "Respiration is which type of chemical reaction?"
+    },
+    "options_hi": ["ऑक्सीकरण", "अपचयन", "उदासीनीकरण", "अवक्षेपण"],
+    "options_en": ["Oxidation", "Reduction", "Neutralization", "Precipitation"],
+    "correct_answer_hi": "ऑक्सीकरण",
+    "correct_answer_en": "Oxidation",
+    "topic_hi": "रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "topic_en": "Chemical Reactions and Equations",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_058",
+    "question": {
+      "hi": "रक्त का pH मान कितना होता है?",
+      "en": "What is the pH value of blood?"
+    },
+    "options_hi": ["7.35-7.45", "6.5-7.0", "8.0-8.5", "5.0-5.5"],
+    "options_en": ["7.35-7.45", "6.5-7.0", "8.0-8.5", "5.0-5.5"],
+    "correct_answer_hi": "7.35-7.45",
+    "correct_answer_en": "7.35-7.45",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_059",
+    "question": {
+      "hi": "दंत क्षय का कारण क्या है?",
+      "en": "What causes tooth decay?"
+    },
+    "options_hi": ["अम्लीय pH", "क्षारीय pH", "तटस्थ pH", "उच्च तापमान"],
+    "options_en": ["Acidic pH", "Basic pH", "Neutral pH", "High temperature"],
+    "correct_answer_hi": "अम्लीय pH",
+    "correct_answer_en": "Acidic pH",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_060",
+    "question": {
+      "hi": "मनुष्य के शरीर में सबसे प्रचुर मात्रा में पाई जाने वाली धातु कौन सी है?",
+      "en": "Which is the most abundant metal in human body?"
+    },
+    "options_hi": ["लोहा", "कैल्शियम", "सोडियम", "पोटैशियम"],
+    "options_en": ["Iron", "Calcium", "Sodium", "Potassium"],
+    "correct_answer_hi": "कैल्शियम",
+    "correct_answer_en": "Calcium",
+    "topic_hi": "धातु एवं अधातु",
+    "topic_en": "Metals and Non-metals",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_061",
+    "question": {
+      "hi": "श्वसन के दौरान ग्लूकोज का पूर्ण ऑक्सीकरण होने पर कितनी ATP अणु बनते हैं?",
+      "en": "How many ATP molecules are produced during complete oxidation of glucose in respiration?"
+    },
+    "options_hi": ["2", "36", "38", "40"],
+    "options_en": ["2", "36", "38", "40"],
+    "correct_answer_hi": "38",
+    "correct_answer_en": "38",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_062",
+    "question": {
+      "hi": "मनुष्य के मस्तिष्क का सबसे बड़ा भाग कौन सा है?",
+      "en": "Which is the largest part of human brain?"
+    },
+    "options_hi": ["सेरीब्रम", "सेरीबेलम", "मेडुला ऑब्लोंगेटा", "हाइपोथैलेमस"],
+    "options_en": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Hypothalamus"],
+    "correct_answer_hi": "सेरीब्रम",
+    "correct_answer_en": "Cerebrum",
+    "topic_hi": "नियंत्रण एवं समन्वय",
+    "topic_en": "Control and Coordination",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_063",
+    "question": {
+      "hi": "पादप हॉर्मोन ऑक्सिन का मुख्य कार्य क्या है?",
+      "en": "What is the main function of plant hormone auxin?"
+    },
+    "options_hi": ["कोशिका विभाजन", "कोशिका दीर्घीकरण", "पत्तियों का गिरना", "फलों का पकना"],
+    "options_en": ["Cell division", "Cell elongation", "Leaf fall", "Fruit ripening"],
+    "correct_answer_hi": "कोशिका दीर्घीकरण",
+    "correct_answer_en": "Cell elongation",
+    "topic_hi": "नियंत्रण एवं समन्वय",
+    "topic_en": "Control and Coordination",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_064",
+    "question": {
+      "hi": "इन्सुलिन हॉर्मोन किस अंग से स्रावित होता है?",
+      "en": "From which organ is insulin hormone secreted?"
+    },
+    "options_hi": ["यकृत", "अग्न्याशय", "वृक्क", "थाइरॉइड"],
+    "options_en": ["Liver", "Pancreas", "Kidneys", "Thyroid"],
+    "correct_answer_hi": "अग्न्याशय",
+    "correct_answer_en": "Pancreas",
+    "topic_hi": "नियंत्रण एवं समन्वय",
+    "topic_en": "Control and Coordination",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_065",
+    "question": {
+      "hi": "जैव निम्नीकरणीय पदार्थ क्या हैं?",
+      "en": "What are biodegradable substances?"
+    },
+    "options_hi": ["प्राकृतिक पदार्थ जो सूक्ष्मजीवों द्वारा विघटित हो जाते हैं", "प्लास्टिक जैसे पदार्थ", "धातु के पदार्थ", "कांच के पदार्थ"],
+    "options_en": ["Natural substances decomposed by microorganisms", "Plastic like substances", "Metallic substances", "Glass substances"],
+    "correct_answer_hi": "प्राकृतिक पदार्थ जो सूक्ष्मजीवों द्वारा विघटित हो जाते हैं",
+    "correct_answer_en": "Natural substances decomposed by microorganisms",
+    "topic_hi": "हमारा पर्यावरण",
+    "topic_en": "Our Environment",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_066",
+    "question": {
+      "hi": "ओजोन परत किस गैस से बनी है?",
+      "en": "Ozone layer is made up of which gas?"
+    },
+    "options_hi": ["ऑक्सीजन", "ओजोन", "नाइट्रोजन", "कार्बन डाइऑक्साइड"],
+    "options_en": ["Oxygen", "Ozone", "Nitrogen", "Carbon dioxide"],
+    "correct_answer_hi": "ओजोन",
+    "correct_answer_en": "Ozone",
+    "topic_hi": "हमारा पर्यावरण",
+    "topic_en": "Our Environment",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_067",
+    "question": {
+      "hi": "पारिस्थितिकी तंत्र में उत्पादक कौन होते हैं?",
+      "en": "Who are the producers in an ecosystem?"
+    },
+    "options_hi": ["हरित पौधे", "जंतु", "मृतजीवी", "परजीवी"],
+    "options_en": ["Green plants", "Animals", "Saprophytes", "Parasites"],
+    "correct_answer_hi": "हरित पौधे",
+    "correct_answer_en": "Green plants",
+    "topic_hi": "हमारा पर्यावरण",
+    "topic_en": "Our Environment",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_068",
+    "question": {
+      "hi": "वायुमंडल में कार्बन डाइऑक्साइड के बढ़ने से क्या होता है?",
+      "en": "What happens when carbon dioxide increases in atmosphere?"
+    },
+    "options_hi": ["वैश्विक ठंडक", "वैश्विक तापन", "ओजोन क्षरण", "अम्ल वर्षा"],
+    "options_en": ["Global cooling", "Global warming", "Ozone depletion", "Acid rain"],
+    "correct_answer_hi": "वैश्विक तापन",
+    "correct_answer_en": "Global warming",
+    "topic_hi": "प्राकृतिक संसाधनों का प्रबंधन",
+    "topic_en": "Management of Natural Resources",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_069",
+    "question": {
+      "hi": "जैव विविधता के संरक्षण के लिए कौन सी विधि सर्वोत्तम है?",
+      "en": "Which method is best for conservation of biodiversity?"
+    },
+    "options_hi": ["जैवमंडल संरक्षित क्षेत्र", "प्रजनन केंद्र", "बीज बैंक", "वनस्पति उद्यान"],
+    "options_en": ["Biosphere reserves", "Breeding centers", "Seed banks", "Botanical gardens"],
+    "correct_answer_hi": "जैवमंडल संरक्षित क्षेत्र",
+    "correct_answer_en": "Biosphere reserves",
+    "topic_hi": "प्राकृतिक संसाधनों का प्रबंधन",
+    "topic_en": "Management of Natural Resources",
+    "subject": "biology",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_070",
+    "question": {
+      "hi": "कौन सा रोग जीवाणु द्वारा नहीं फैलता?",
+      "en": "Which disease is not caused by bacteria?"
+    },
+    "options_hi": ["टाइफाइड", "टीबी", "मलेरिया", "हैजा"],
+    "options_en": ["Typhoid", "Tuberculosis", "Malaria", "Cholera"],
+    "correct_answer_hi": "मलेरिया",
+    "correct_answer_en": "Malaria",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_071",
+    "question": {
+      "hi": "प्रकाश का वर्ण विक्षेपण किस यंत्र से किया जाता है?",
+      "en": "Dispersion of light is done by which instrument?"
+    },
+    "options_hi": ["अवतल दर्पण", "उत्तल लेंस", "प्रिज्म", "समतल दर्पण"],
+    "options_en": ["Concave mirror", "Convex lens", "Prism", "Plane mirror"],
+    "correct_answer_hi": "प्रिज्म",
+    "correct_answer_en": "Prism",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_072",
+    "question": {
+      "hi": "लेंस सूत्र क्या है?",
+      "en": "What is the lens formula?"
+    },
+    "options_hi": ["1/f = 1/v - 1/u", "1/f = 1/v + 1/u", "f = v + u", "f = v - u"],
+    "options_en": ["1/f = 1/v - 1/u", "1/f = 1/v + 1/u", "f = v + u", "f = v - u"],
+    "correct_answer_hi": "1/f = 1/v - 1/u",
+    "correct_answer_en": "1/f = 1/v - 1/u",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_073",
+    "question": {
+      "hi": "वस्तु को उत्तल लेंस के फोकस और प्रकाश केंद्र के बीच रखने पर प्रतिबिंब कैसा बनेगा?",
+      "en": "When an object is placed between focus and optical center of a convex lens, what type of image is formed?"
+    },
+    "options_hi": ["वास्तविक और उल्टा", "आभासी और सीधा", "वास्तविक और सीधा", "आभासी और उल्टा"],
+    "options_en": ["Real and inverted", "Virtual and erect", "Real and erect", "Virtual and inverted"],
+    "correct_answer_hi": "आभासी और सीधा",
+    "correct_answer_en": "Virtual and erect",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_074",
+    "question": {
+      "hi": "1 डायोप्टर किस लेंस की क्षमता है?",
+      "en": "1 diopter is the power of which lens?"
+    },
+    "options_hi": ["1 मीटर फोकस दूरी का लेंस", "10 सेमी फोकस दूरी का लेंस", "100 सेमी फोकस दूरी का लेंस", "0.5 मीटर फोकस दूरी का लेंस"],
+    "options_en": ["Lens with 1 meter focal length", "Lens with 10 cm focal length", "Lens with 100 cm focal length", "Lens with 0.5 meter focal length"],
+    "correct_answer_hi": "1 मीटर फोकस दूरी का लेंस",
+    "correct_answer_en": "Lens with 1 meter focal length",
+    "topic_hi": "प्रकाश-परावर्तन तथा अपवर्तन",
+    "topic_en": "Light - Reflection and Refraction",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_075",
+    "question": {
+      "hi": "सूर्योदय और सूर्यास्त के समय सूर्य लाल क्यों दिखाई देता है?",
+      "en": "Why does the sun appear red during sunrise and sunset?"
+    },
+    "options_hi": ["प्रकाश का प्रकीर्णन", "प्रकाश का परावर्तन", "प्रकाश का अपवर्तन", "प्रकाश का व्यतिकरण"],
+    "options_en": ["Scattering of light", "Reflection of light", "Refraction of light", "Interference of light"],
+    "correct_answer_hi": "प्रकाश का प्रकीर्णन",
+    "correct_answer_en": "Scattering of light",
+    "topic_hi": "मानव नेत्र तथा रंगबिरंगा संसार",
+    "topic_en": "Human Eye and Colourful World",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_076",
+    "question": {
+      "hi": "आकाश नीला क्यों दिखाई देता है?",
+      "en": "Why does the sky appear blue?"
+    },
+    "options_hi": ["नीले प्रकाश का अधिक प्रकीर्णन", "लाल प्रकाश का अधिक प्रकीर्णन", "पीले प्रकाश का अधिक प्रकीर्णन", "हरे प्रकाश का अधिक प्रकीर्णन"],
+    "options_en": ["More scattering of blue light", "More scattering of red light", "More scattering of yellow light", "More scattering of green light"],
+    "correct_answer_hi": "नीले प्रकाश का अधिक प्रकीर्णन",
+    "correct_answer_en": "More scattering of blue light",
+    "topic_hi": "मानव नेत्र तथा रंगबिरंगा संसार",
+    "topic_en": "Human Eye and Colourful World",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_077",
+    "question": {
+      "hi": "विद्युत हीटर में किस धातु का तार उपयोग होता है?",
+      "en": "Which metal wire is used in electric heater?"
+    },
+    "options_hi": ["ताँबा", "एल्युमीनियम", "नाइक्रोम", "लोहा"],
+    "options_en": ["Copper", "Aluminum", "Nichrome", "Iron"],
+    "correct_answer_hi": "नाइक्रोम",
+    "correct_answer_en": "Nichrome",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_078",
+    "question": {
+      "hi": "विद्युत बल्ब के फिलामेंट के लिए किस धातु का उपयोग होता है?",
+      "en": "Which metal is used for filament of electric bulb?"
+    },
+    "options_hi": ["ताँबा", "टंगस्टन", "नाइक्रोम", "लोहा"],
+    "options_en": ["Copper", "Tungsten", "Nichrome", "Iron"],
+    "correct_answer_hi": "टंगस्टन",
+    "correct_answer_en": "Tungsten",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_079",
+    "question": {
+      "hi": "विद्युत मोटर में विभक्त वलय का क्या कार्य है?",
+      "en": "What is the function of split ring in electric motor?"
+    },
+    "options_hi": ["धारा की दिशा बदलना", "धारा को नियंत्रित करना", "घूर्णन गति बढ़ाना", "ऊर्जा संग्रहित करना"],
+    "options_en": ["To change direction of current", "To control current", "To increase rotational speed", "To store energy"],
+    "correct_answer_hi": "धारा की दिशा बदलना",
+    "correct_answer_en": "To change direction of current",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_PHY_080",
+    "question": {
+      "hi": "विद्युत जनरेटर द्वारा उत्पन्न धारा किस प्रकार की होती है?",
+      "en": "What type of current is generated by electric generator?"
+    },
+    "options_hi": ["प्रत्यावर्ती धारा", "दिष्ट धारा", "नियत धारा", "उच्च आवृत्ति धारा"],
+    "options_en": ["Alternating current", "Direct current", "Constant current", "High frequency current"],
+    "correct_answer_hi": "प्रत्यावर्ती धारा",
+    "correct_answer_en": "Alternating current",
+    "topic_hi": "विद्युत",
+    "topic_en": "Electricity",
+    "subject": "physics",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_081",
+    "question": {
+      "hi": "अम्लीय वर्षा का मुख्य कारण क्या है?",
+      "en": "What is the main cause of acid rain?"
+    },
+    "options_hi": ["सल्फर डाइऑक्साइड और नाइट्रोजन ऑक्साइड", "कार्बन डाइऑक्साइड", "ऑक्सीजन", "मीथेन"],
+    "options_en": ["Sulfur dioxide and nitrogen oxides", "Carbon dioxide", "Oxygen", "Methane"],
+    "correct_answer_hi": "सल्फर डाइऑक्साइड और नाइट्रोजन ऑक्साइड",
+    "correct_answer_en": "Sulfur dioxide and nitrogen oxides",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_082",
+    "question": {
+      "hi": "वात्या भट्टी में किसका उपयोग किया जाता है?",
+      "en": "What is used in blast furnace?"
+    },
+    "options_hi": ["लोहा अयस्क का निष्कर्षण", "एल्युमिनियम निष्कर्षण", "ताँबा निष्कर्षण", "जस्ता निष्कर्षण"],
+    "options_en": ["Extraction of iron ore", "Extraction of aluminum", "Extraction of copper", "Extraction of zinc"],
+    "correct_answer_hi": "लोहा अयस्क का निष्कर्षण",
+    "correct_answer_en": "Extraction of iron ore",
+    "topic_hi": "धातु एवं अधातु",
+    "topic_en": "Metals and Non-metals",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_083",
+    "question": {
+      "hi": "गैसोलीन में टेट्रा एथिल लेड क्यों मिलाया जाता था?",
+      "en": "Why was tetraethyl lead added to gasoline?"
+    },
+    "options_hi": ["ऑक्टेन संख्या बढ़ाने के लिए", "रंग देने के लिए", "गंध के लिए", "दहन रोकने के लिए"],
+    "options_en": ["To increase octane number", "For color", "For smell", "To prevent combustion"],
+    "correct_answer_hi": "ऑक्टेन संख्या बढ़ाने के लिए",
+    "correct_answer_en": "To increase octane number",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_084",
+    "question": {
+      "hi": "आधुनिक आवर्त सारणी में तत्वों के आवर्त में क्या परिवर्तन होता है?",
+      "en": "What changes occur in periods of modern periodic table?"
+    },
+    "options_hi": ["परमाणु संख्या बढ़ती है", "इलेक्ट्रॉनिक विन्यास बदलता है", "धात्विक गुण बदलता है", "उपरोक्त सभी"],
+    "options_en": ["Atomic number increases", "Electronic configuration changes", "Metallic character changes", "All of the above"],
+    "correct_answer_hi": "उपरोक्त सभी",
+    "correct_answer_en": "All of the above",
+    "topic_hi": "तत्वों का आवर्त वर्गीकरण",
+    "topic_en": "Periodic Classification of Elements",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_085",
+    "question": {
+      "hi": "हैलोजन समूह के तत्वों की विद्युत्-ऋणात्मकता कैसी होती है?",
+      "en": "What is the electronegativity of halogen group elements?"
+    },
+    "options_hi": ["बहुत उच्च", "बहुत निम्न", "मध्यम", "शून्य"],
+    "options_en": ["Very high", "Very low", "Medium", "Zero"],
+    "correct_answer_hi": "बहुत उच्च",
+    "correct_answer_en": "Very high",
+    "topic_hi": "तत्वों का आवर्त वर्गीकरण",
+    "topic_en": "Periodic Classification of Elements",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_086",
+    "question": {
+      "hi": "प्राकृतिक रबर किसका बहुलक है?",
+      "en": "Natural rubber is polymer of what?"
+    },
+    "options_hi": ["आइसोप्रीन", "इथाइलीन", "प्रोपीलीन", "विनाइल क्लोराइड"],
+    "options_en": ["Isoprene", "Ethylene", "Propylene", "Vinyl chloride"],
+    "correct_answer_hi": "आइसोप्रीन",
+    "correct_answer_en": "Isoprene",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_087",
+    "question": {
+      "hi": "पॉलीथीन किसका बहुलक है?",
+      "en": "Polythene is polymer of what?"
+    },
+    "options_hi": ["इथाइलीन", "प्रोपीलीन", "विनाइल क्लोराइड", "स्टाइरीन"],
+    "options_en": ["Ethylene", "Propylene", "Vinyl chloride", "Styrene"],
+    "correct_answer_hi": "इथाइलीन",
+    "correct_answer_en": "Ethylene",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_088",
+    "question": {
+      "hi": "विशिष्ट परीक्षण जिससे एल्कीन और एल्केन में अंतर किया जा सके:",
+      "en": "Specific test to distinguish between alkene and alkane:"
+    },
+    "options_hi": ["ब्रोमीन जल परीक्षण", "लिटमस परीक्षण", "फेनॉल्फथेलिन परीक्षण", "बेंजीन परीक्षण"],
+    "options_en": ["Bromine water test", "Litmus test", "Phenolphthalein test", "Benzene test"],
+    "correct_answer_hi": "ब्रोमीन जल परीक्षण",
+    "correct_answer_en": "Bromine water test",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_089",
+    "question": {
+      "hi": "सोडियम धातु जल के साथ अभिक्रिया कर क्या बनाती है?",
+      "en": "What does sodium metal form when reacting with water?"
+    },
+    "options_hi": ["सोडियम हाइड्रॉक्साइड और हाइड्रोजन", "सोडियम ऑक्साइड", "सोडियम कार्बोनेट", "सोडियम क्लोराइड"],
+    "options_en": ["Sodium hydroxide and hydrogen", "Sodium oxide", "Sodium carbonate", "Sodium chloride"],
+    "correct_answer_hi": "सोडियम हाइड्रॉक्साइड और हाइड्रोजन",
+    "correct_answer_en": "Sodium hydroxide and hydrogen",
+    "topic_hi": "धातु एवं अधातु",
+    "topic_en": "Metals and Non-metals",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_CHEM_090",
+    "question": {
+      "hi": "तनु सल्फ्यूरिक अम्ल में जिंक डालने पर कौन सी गैस निकलती है?",
+      "en": "Which gas is released when zinc is added to dilute sulfuric acid?"
+    },
+    "options_hi": ["हाइड्रोजन", "ऑक्सीजन", "कार्बन डाइऑक्साइड", "नाइट्रोजन"],
+    "options_en": ["Hydrogen", "Oxygen", "Carbon dioxide", "Nitrogen"],
+    "correct_answer_hi": "हाइड्रोजन",
+    "correct_answer_en": "Hydrogen",
+    "topic_hi": "अम्ल, क्षारक एवं लवण",
+    "topic_en": "Acids, Bases and Salts",
+    "subject": "chemistry",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_091",
+    "question": {
+      "hi": "वनस्पति तेलों को वनस्पति घी में बदलने की प्रक्रिया क्या कहलाती है?",
+      "en": "What is the process of converting vegetable oils to vegetable ghee called?"
+    },
+    "options_hi": ["हाइड्रोजनीकरण", "ऑक्सीकरण", "साबुनीकरण", "अम्लीकरण"],
+    "options_en": ["Hydrogenation", "Oxidation", "Saponification", "Acidification"],
+    "correct_answer_hi": "हाइड्रोजनीकरण",
+    "correct_answer_en": "Hydrogenation",
+    "topic_hi": "कार्बन और उसके यौगिक",
+    "topic_en": "Carbon and its Compounds",
+    "subject": "chemistry",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_092",
+    "question": {
+      "hi": "प्रतिरक्षीकरण में क्या उपयोग किया जाता है?",
+      "en": "What is used in immunization?"
+    },
+    "options_hi": ["प्रतिजन", "प्रतिरक्षी", "प्रतिजन या प्रतिरक्षी", "एंटीबायोटिक"],
+    "options_en": ["Antigen", "Antibody", "Antigen or antibody", "Antibiotic"],
+    "correct_answer_hi": "प्रतिजन या प्रतिरक्षी",
+    "correct_answer_en": "Antigen or antibody",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_093",
+    "question": {
+      "hi": "मलेरिया परजीवी का वाहक क्या है?",
+      "en": "What is the carrier of malaria parasite?"
+    },
+    "options_hi": ["मादा एनोफिलीज मच्छर", "मादा क्यूलेक्स मच्छर", "चूहा", "मक्खी"],
+    "options_en": ["Female Anopheles mosquito", "Female Culex mosquito", "Rat", "Fly"],
+    "correct_answer_hi": "मादा एनोफिलीज मच्छर",
+    "correct_answer_en": "Female Anopheles mosquito",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_094",
+    "question": {
+      "hi": "एड्स विषाणु क्या नष्ट करता है?",
+      "en": "What does AIDS virus destroy?"
+    },
+    "options_hi": ["T-लिम्फोसाइट्स", "B-लिम्फोसाइट्स", "लाल रक्त कोशिकाएँ", "श्वेत रक्त कोशिकाएँ"],
+    "options_en": ["T-lymphocytes", "B-lymphocytes", "Red blood cells", "White blood cells"],
+    "correct_answer_hi": "T-लिम्फोसाइट्स",
+    "correct_answer_en": "T-lymphocytes",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_095",
+    "question": {
+      "hi": "मानव में कितनी जोड़ी कपाल तंत्रिकाएँ होती हैं?",
+      "en": "How many pairs of cranial nerves are there in humans?"
+    },
+    "options_hi": ["12", "24", "31", "43"],
+    "options_en": ["12", "24", "31", "43"],
+    "correct_answer_hi": "12",
+    "correct_answer_en": "12",
+    "topic_hi": "नियंत्रण एवं समन्वय",
+    "topic_en": "Control and Coordination",
+    "subject": "biology",
+    "difficulty": "hard",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_096",
+    "question": {
+      "hi": "पादप में जल और खनिजों का अवशोषण किसके द्वारा होता है?",
+      "en": "Absorption of water and minerals in plants occurs through:"
+    },
+    "options_hi": ["मूल रोम", "रंध्र", "जाइलम", "फ्लोएम"],
+    "options_en": ["Root hairs", "Stomata", "Xylem", "Phloem"],
+    "correct_answer_hi": "मूल रोम",
+    "correct_answer_en": "Root hairs",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_097",
+    "question": {
+      "hi": "मनुष्य के शरीर की सबसे बड़ी ग्रंथि कौन सी है?",
+      "en": "Which is the largest gland in human body?"
+    },
+    "options_hi": ["यकृत", "अग्न्याशय", "वृक्क", "थाइरॉइड"],
+    "options_en": ["Liver", "Pancreas", "Kidneys", "Thyroid"],
+    "correct_answer_hi": "यकृत",
+    "correct_answer_en": "Liver",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "easy",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_098",
+    "question": {
+      "hi": "मनुष्य के शरीर में रक्त का शुद्धिकरण कहाँ होता है?",
+      "en": "Where does purification of blood occur in human body?"
+    },
+    "options_hi": ["वृक्क", "यकृत", "हृदय", "फेफड़े"],
+    "options_en": ["Kidneys", "Liver", "Heart", "Lungs"],
+    "correct_answer_hi": "वृक्क",
+    "correct_answer_en": "Kidneys",
+    "topic_hi": "जीवन प्रक्रियाएँ",
+    "topic_en": "Life Processes",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_099",
+    "question": {
+      "hi": "नाइट्रोजन चक्र में नाइट्रोजन का स्थिरीकरण कौन करता है?",
+      "en": "Who fixes nitrogen in nitrogen cycle?"
+    },
+    "options_hi": ["जीवाणु", "कवक", "शैवाल", "कीट"],
+    "options_en": ["Bacteria", "Fungi", "Algae", "Insects"],
+    "correct_answer_hi": "जीवाणु",
+    "correct_answer_en": "Bacteria",
+    "topic_hi": "हमारा पर्यावरण",
+    "topic_en": "Our Environment",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  },
+  {
+    "id": "SCI_10_BIO_100",
+    "question": {
+      "hi": "ऊर्जा पिरामिड का आधार क्या होता है?",
+      "en": "What forms the base of energy pyramid?"
+    },
+    "options_hi": ["उत्पादक", "प्राथमिक उपभोक्ता", "द्वितीयक उपभोक्ता", "तृतीयक उपभोक्ता"],
+    "options_en": ["Producers", "Primary consumers", "Secondary consumers", "Tertiary consumers"],
+    "correct_answer_hi": "उत्पादक",
+    "correct_answer_en": "Producers",
+    "topic_hi": "हमारा पर्यावरण",
+    "topic_en": "Our Environment",
+    "subject": "biology",
+    "difficulty": "medium",
+    "marks": 1
+  }
+]

@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import '../dashboard.css';
 
 export const SalesChart: React.FC = () => {
   const [timeRange, setTimeRange] = useState<'weekly' | 'monthly'>('weekly');

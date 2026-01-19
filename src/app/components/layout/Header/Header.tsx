@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
-import './Header.css';
+import React, { useState, useEffect } from 'react';
+import { getLogoPlaceholder } from '@/app/utils/placeholders';
 import { MainNav } from './MainNav';
 import { SearchBar } from './SearchBar';
 import { UserMenu } from './UserMenu';
@@ -9,61 +9,60 @@ import { CartIcon } from './CartIcon';
 
 export const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [language, setLanguage] = useState('en');
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [cartCount, setCartCount] = useState(0);
 
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen);
-  };
+  // Close mobile menu when window is resized to desktop size
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth > 768 && isMenuOpen) {
+        setIsMenuOpen(false);
+      }
+    };
 
-  const handleLanguageChange = (lang: string) => {
-    setLanguage(lang);
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, [isMenuOpen]);
+
+  // Prevent body scroll when mobile menu is open
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [isMenuOpen]);
+
+  const toggleMenu = () => {
+    setIsMenuOpen((prev) => !prev);
   };
 
   return (
-    <header className="header">
-      {/* Top bar with language selector */}
-      <div className="header-top">
-        <div className="container">
-          <div className="top-bar-content">
-            <div className="language-selector">
-              <select 
-                value={language}
-                onChange={(e) => handleLanguageChange(e.target.value)}
-                className="language-select"
-              >
-                <option value="en">English</option>
-                <option value="ur">اردو</option>
-                <option value="ar">العربية</option>
-              </select>
-            </div>
-            <div className="top-links">
-              {isAuthenticated ? (
-                <span className="welcome-text">Welcome back!</span>
-              ) : (
-                <>
-                  <a href="/login" className="top-link">Sign In</a>
-                  <span className="separator">|</span>
-                  <a href="/register" className="top-link">Create Account</a>
-                </>
-              )}
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Main header */}
+    <header className="header" role="banner">
       <div className="header-main">
         <div className="container">
           <div className="header-wrapper">
             {/* Logo */}
             <div className="logo-section">
-              <a href="/" className="logo">
-                <img src="/logo.png" alt="KHAD" className="logo-img" />
+              <a href="/" className="logo" aria-label="KHAD Shop Home">
+                <img 
+                  src={getLogoPlaceholder('KHAD')} 
+                  alt="KHAD Shop Logo" 
+                  className="logo-img"
+                  width="36"
+                  height="36"
+                />
                 <span className="logo-text">KHAD Shop</span>
               </a>
             </div>
+
+            {/* Navigation menu - Desktop */}
+            <nav className="header-nav-desktop" aria-label="Main navigation">
+              <MainNav isOpen={isMenuOpen} />
+            </nav>
 
             {/* Search bar */}
             <div className="search-section">
@@ -79,7 +78,9 @@ export const Header: React.FC = () => {
               <button 
                 className={`hamburger ${isMenuOpen ? 'active' : ''}`}
                 onClick={toggleMenu}
-                aria-label="Toggle menu"
+                aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+                aria-expanded={isMenuOpen}
+                type="button"
               >
                 <span className="hamburger-line"></span>
                 <span className="hamburger-line"></span>
@@ -90,8 +91,11 @@ export const Header: React.FC = () => {
         </div>
       </div>
 
-      {/* Navigation menu */}
-      <nav className={`header-nav ${isMenuOpen ? 'mobile-open' : ''}`}>
+      {/* Navigation menu - Mobile */}
+      <nav 
+        className={`header-nav-mobile ${isMenuOpen ? 'mobile-open' : ''}`}
+        aria-label="Main navigation"
+      >
         <div className="container">
           <MainNav isOpen={isMenuOpen} />
         </div>

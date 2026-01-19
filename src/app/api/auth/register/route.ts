@@ -1,11 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { UserRole } from '@/types/user';
+import { generateMockToken } from '@/app/lib/demoData';
 
-// Mock user database (replace with real database)
-const users: Record<string, { email: string; password: string; name: string; phone?: string }> = {};
+// In-memory store for new users during session (demo only)
+const newUsers: Record<string, any> = {};
 
 export async function POST(request: NextRequest) {
   try {
-    const { email, password, name, phone } = await request.json();
+    const { email, password, name, phone, role = UserRole.CUSTOMER } = await request.json();
 
     // Validation
     if (!email || !password || !name) {
@@ -15,30 +17,59 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Check if user exists
-    if (users[email]) {
+    // Validate email format
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      return NextResponse.json(
+        { error: 'Invalid email format' },
+        { status: 400 }
+      );
+    }
+
+    // Validate password strength
+    if (password.length < 6) {
+      return NextResponse.json(
+        { error: 'Password must be at least 6 characters' },
+        { status: 400 }
+      );
+    }
+
+    // Check if user already exists
+    if (newUsers[email]) {
       return NextResponse.json(
         { error: 'User already exists' },
         { status: 409 }
       );
     }
 
-    // Create user (in production, hash password with bcrypt)
-    users[email] = {
+    // Create new user
+    const userId = `user-${Date.now()}`;
+    const newUser = {
+      id: userId,
       email,
-      password,
       name,
       phone,
+      role: role as UserRole,
+      createdAt: new Date().toISOString(),
     };
 
-    // Create response with user data (exclude password)
-    const { password: _, ...userWithoutPassword } = users[email];
+    newUsers[email] = {
+      ...newUser,
+      password, // Store password only for demo (never in production)
+    };
 
     return NextResponse.json(
       {
         success: true,
         message: 'User registered successfully',
-        user: userWithoutPassword,
+        user: {
+          id: newUser.id,
+          email: newUser.email,
+          name: newUser.name,
+          phone: newUser.phone,
+          role: newUser.role,
+          createdAt: newUser.createdAt,
+        },
       },
       { status: 201 }
     );

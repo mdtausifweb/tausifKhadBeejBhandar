@@ -3,11 +3,11 @@
 import React from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import './admin-layout.css';
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
+  const [isSidebarCollapsed, setIsSidebarCollapsed] = React.useState(false);
 
   const menuItems = [
     { label: 'Dashboard', href: '/admin/dashboard', icon: '📊' },
@@ -18,18 +18,32 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     { label: 'Content', href: '/admin/content/blog', icon: '📝' },
   ];
 
+  const toggleSidebar = () => {
+    setIsSidebarCollapsed(!isSidebarCollapsed);
+  };
+
   return (
-    <div className="admin-layout">
+    <div className={`admin-layout ${isSidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
       {/* Sidebar */}
-      <aside className={`admin-sidebar ${isMobileMenuOpen ? 'open' : ''}`}>
+      <aside className={`admin-sidebar ${isMobileMenuOpen ? 'open' : ''} ${isSidebarCollapsed ? 'collapsed' : ''}`}>
         <div className="sidebar-header">
-          <h2>KHAD Admin</h2>
-          <button
-            className="mobile-close"
-            onClick={() => setIsMobileMenuOpen(false)}
-          >
-            ✕
-          </button>
+          {!isSidebarCollapsed && <h2>KHAD Admin</h2>}
+          <div className="sidebar-header-actions">
+            <button
+              className="sidebar-toggle"
+              onClick={toggleSidebar}
+              aria-label="Toggle sidebar"
+              title={isSidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+            >
+              {isSidebarCollapsed ? '→' : '←'}
+            </button>
+            <button
+              className="mobile-close"
+              onClick={() => setIsMobileMenuOpen(false)}
+            >
+              ✕
+            </button>
+          </div>
         </div>
 
         <nav className="sidebar-nav">
@@ -38,6 +52,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               key={item.href}
               href={item.href}
               className="nav-item"
+              data-label={item.label}
               onClick={() => setIsMobileMenuOpen(false)}
             >
               <span className="nav-icon">{item.icon}</span>
@@ -54,7 +69,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       </aside>
 
       {/* Main Content */}
-      <main className="admin-main">
+      <main className={`admin-main ${isSidebarCollapsed ? 'sidebar-collapsed' : ''}`}>
         <div className="admin-top-bar">
           <button
             className="mobile-menu-btn"

@@ -1,21 +1,20 @@
 'use client';
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
-
-export interface User {
-  id: string;
-  email: string;
-  name: string;
-  phone?: string;
-}
+import { User, UserRole } from '@/types/user';
 
 export interface AuthContextType {
   user: User | null;
   isAuthenticated: boolean;
   isLoading: boolean;
+  userRole: UserRole | null;
   login: (email: string, password: string) => Promise<void>;
-  register: (email: string, password: string, name: string, phone?: string) => Promise<void>;
+  register: (email: string, password: string, name: string, phone?: string, role?: UserRole) => Promise<void>;
   logout: () => Promise<void>;
+  hasRole: (role: UserRole | UserRole[]) => boolean;
+  isAdmin: () => boolean;
+  isVendor: () => boolean;
+  isCustomer: () => boolean;
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
@@ -28,10 +27,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     const checkAuth = async () => {
       try {
-        const token = localStorage.getItem('authToken');
         const storedUser = localStorage.getItem('user');
         
-        if (token && storedUser) {
+        if (storedUser) {
           setUser(JSON.parse(storedUser));
         }
       } catch (error) {
@@ -70,13 +68,13 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
-  const register = async (email: string, password: string, name: string, phone?: string) => {
+  const register = async (email: string, password: string, name: string, phone?: string, role: UserRole = UserRole.CUSTOMER) => {
     setIsLoading(true);
     try {
       const response = await fetch('/api/auth/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, password, name, phone }),
+        body: JSON.stringify({ email, password, name, phone, role }),
       });
 
       if (!response.ok) {
@@ -118,15 +116,33 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
+  // Role checking methods
+  const hasRole = (role: UserRole | UserRole[]): boolean => {
+    if (!user) return false;
+    if (Array.isArray(role)) {
+      return role.includes(user.role);
+    }
+    return user.role === role;
+  };
+
+  const isAdmin = (): boolean => hasRole(UserRole.ADMIN);
+  const isVendor = (): boolean => hasRole(UserRole.VENDOR);
+  const isCustomer = (): boolean => hasRole(UserRole.CUSTOMER);
+
   return (
     <AuthContext.Provider
       value={{
         user,
         isAuthenticated: !!user,
         isLoading,
+        userRole: user?.role || null,
         login,
         register,
         logout,
+        hasRole,
+        isAdmin,
+        isVendor,
+        isCustomer,
       }}
     >
       {children}

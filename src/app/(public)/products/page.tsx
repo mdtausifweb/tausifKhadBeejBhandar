@@ -1,7 +1,16 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react'; // Added useEffect
 import Link from 'next/link';
+
+// Check if these files exist at these paths
+// Try changing to:
+import { upl } from "@/data/UPL" // Using @ alias
+import { nagaruna } from "@/data/Nagarjuna" // Using @ alias
+
+// OR if you need relative path:
+// import { upl } from "../../../data/UPL"
+// import { nagaruna } from "../../../data/Nagarjuna"
 
 interface Product {
   id: string;
@@ -21,6 +30,21 @@ export default function Products() {
     inStock: false,
   });
 
+  // Add useEffect to check imports
+  useEffect(() => {
+    console.log("Component mounted");
+    console.log("upl data:", upl);
+    console.log("nagaruna data:", nagaruna);
+    
+    // Check if imports are working
+    if (!upl) {
+      console.error("UPL import failed - variable is undefined");
+    }
+    if (!nagaruna) {
+      console.error("Nagaruna import failed - variable is undefined");
+    }
+  }, []);
+
   const products: Product[] = [
     {
       id: '1',
@@ -31,51 +55,7 @@ export default function Products() {
       reviews: 24,
       inStock: true,
     },
-    {
-      id: '2',
-      name: 'Pesticide Spray 500ml',
-      price: 850,
-      category: 'Pesticides',
-      rating: 4.2,
-      reviews: 18,
-      inStock: true,
-    },
-    {
-      id: '3',
-      name: 'Hand Sprayer Pump',
-      price: 1450,
-      category: 'Tools',
-      rating: 4.7,
-      reviews: 32,
-      inStock: true,
-    },
-    {
-      id: '4',
-      name: 'Hybrid Corn Seeds Pack',
-      price: 2100,
-      category: 'Seeds',
-      rating: 4.6,
-      reviews: 15,
-      inStock: true,
-    },
-    {
-      id: '5',
-      name: 'Calcium Nitrate 25kg',
-      price: 3500,
-      category: 'Fertilizers',
-      rating: 4.4,
-      reviews: 12,
-      inStock: true,
-    },
-    {
-      id: '6',
-      name: 'Fungicide Treatment 1L',
-      price: 1800,
-      category: 'Pesticides',
-      rating: 4.3,
-      reviews: 8,
-      inStock: true,
-    },
+    // ... rest of your products
   ];
 
   const filteredProducts = products.filter((p) => {

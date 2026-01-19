@@ -3,7 +3,7 @@
 import React from 'react';
 import { Newsletter } from './Newsletter';
 import { SocialIcons } from './SocialIcons';
-import './Footer.css';
+import { getLogoPlaceholder, getCertificationPlaceholder } from '../../../utils/placeholders';
 
 export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
             {/* Company Info Section */}
             <div className="footer-section company-info">
               <div className="company-logo">
-                <img src="/logo.png" alt="KHAD" className="logo-img" />
+                <img src={getLogoPlaceholder('KHAD')} alt="KHAD" className="logo-img" />
                 <h2 className="company-name">KHAD Shop</h2>
               </div>
               <p className="company-mission">
@@ -131,13 +131,13 @@ export const Footer: React.FC = () => {
               <h4 className="certifications-title">Certifications & Awards</h4>
               <div className="certification-badges">
                 <div className="cert-badge">
-                  <img src="/certifications/iso-9001.png" alt="ISO 9001 Certified" title="ISO 9001 Certified" />
+                  <img src={getCertificationPlaceholder('ISO 9001')} alt="ISO 9001 Certified" title="ISO 9001 Certified" />
                 </div>
                 <div className="cert-badge">
-                  <img src="/certifications/pgmi-member.png" alt="PGMI Member" title="PGMI Member" />
+                  <img src={getCertificationPlaceholder('PGMI Member')} alt="PGMI Member" title="PGMI Member" />
                 </div>
                 <div className="cert-badge">
-                  <img src="/certifications/trusted-badge.png" alt="Trusted Business" title="Trusted Business" />
+                  <img src={getCertificationPlaceholder('Trusted')} alt="Trusted Business" title="Trusted Business" />
                 </div>
               </div>
             </div>

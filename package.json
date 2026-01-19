@@ -18,6 +18,10 @@
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"
   },
+  "resolutions": {
+    "rimraf": "^4.0.0",
+    "glob": "^9.0.0"
+  },
   "scripts": {
     "start": "next dev",
     "build": "next build",

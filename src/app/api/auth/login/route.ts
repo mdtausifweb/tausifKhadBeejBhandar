@@ -1,15 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
-
-// Mock user database (in production, use real database)
-const users: Record<string, { email: string; password: string; name: string; phone?: string; id: string }> = {
-  'test@example.com': {
-    id: '1',
-    email: 'test@example.com',
-    password: 'password123',
-    name: 'Test User',
-    phone: '+923001234567',
-  },
-};
+import {
+  verifyCredentials,
+  generateMockToken,
+} from '@/app/lib/demoData';
 
 export async function POST(request: NextRequest) {
   try {
@@ -23,8 +16,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Find user
-    const user = users[email];
+    // Verify credentials against demo data
+    const user = verifyCredentials(email, password);
     if (!user) {
       return NextResponse.json(
         { error: 'Invalid email or password' },
@@ -32,33 +25,34 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Verify password (in production, use bcrypt)
-    if (user.password !== password) {
-      return NextResponse.json(
-        { error: 'Invalid email or password' },
-        { status: 401 }
-      );
-    }
+    // Generate mock token
+    const token = generateMockToken(user.id);
 
-    // Create response with token and user data
-    const { password: _, ...userWithoutPassword } = user;
-
+    // Return user data with token
     const response = NextResponse.json(
       {
         success: true,
         message: 'Login successful',
-        user: userWithoutPassword,
-        token: 'mock-jwt-token-' + Date.now(), // In production, use real JWT
+        token,
+        user: {
+          id: user.id,
+          email: user.email,
+          name: user.name,
+          phone: user.phone,
+          role: user.role,
+          createdAt: user.createdAt,
+        },
+        expiresIn: 24 * 60 * 60, // 24 hours
       },
       { status: 200 }
     );
 
-    // Set auth cookie
-    response.cookies.set('authToken', 'mock-jwt-token-' + Date.now(), {
+    // Set secure httpOnly cookie (optional, for additional security)
+    response.cookies.set('authToken', token, {
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
       sameSite: 'lax',
-      maxAge: 7 * 24 * 60 * 60, // 7 days
+      maxAge: 24 * 60 * 60, // 24 hours
     });
 
     return response;

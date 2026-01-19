@@ -45,6 +45,7 @@ export const SearchBar: React.FC = () => {
   };
 
   const handleSuggestionClick = (suggestion: SearchSuggestion) => {
+    setShowSuggestions(false);
     if (suggestion.type === 'category') {
       window.location.href = `/categories/${suggestion.title.toLowerCase().replace(/\s/g, '-')}`;
     } else {
